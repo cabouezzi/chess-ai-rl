@@ -1,0 +1,11 @@
+.DS_Store
+build/
+.pytest_cache/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+chess-engine-evaluator/checkpoints/
+chess-engine-evaluator/game-*.txt
+chess-engine-evaluator/train-game-*.txt
